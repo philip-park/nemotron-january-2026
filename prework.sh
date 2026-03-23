@@ -2,7 +2,8 @@
 set -e
 
 # 1. 경로 설정
-export REPO_DIR="$HOME/work/nemotron-january-2026"
+#export REPO_DIR="$HOME/work/nemotron-january-2026"
+export REPO_DIR="$(pwd)"
 export APP_DIR="$REPO_DIR/app"
 export VENV_PATH="$REPO_DIR/.venv"
 
